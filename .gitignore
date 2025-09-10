@@ -1,0 +1,31 @@
+﻿# Entornos / caches
+.venv/
+__pycache__/
+.ruff_cache/
+.mypy_cache/
+
+# Datos y modelos locales
+01_data/
+02_models/
+03_logs/
+dataset/
+mlruns/
+data_raw/
+data_cache/
+artifacts/
+*.db
+*.sqlite
+*.pkl
+*.joblib
+
+# Live & logs
+03_logs/
+**/data_live/
+*.log
+
+# Parquet históricos (si NO quieres subirlos)
+*.parquet
+
+# Secretos
+.env
+.env.*
